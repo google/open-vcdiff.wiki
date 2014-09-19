@@ -43,9 +43,11 @@ On Solaris 10, if you run across a build error `"libstdc++.la is not a valid lib
 ## Installing the package
 See the INSTALL file for (generic) installation instructions for C++: basically:
 
-`./configure
+```bash
+./configure
 make
-sudo make install`
+sudo make install
+```
 
 
 `make` will compile and link the `open-vcdiff` libraries and unit tests as well as `vcdiff`, a simple command-line utility to run the encoder and decoder. `make install` will create a google subdirectory under `/usr/local/include` if it does not already exist.

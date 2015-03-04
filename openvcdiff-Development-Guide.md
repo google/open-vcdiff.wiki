@@ -32,7 +32,7 @@ As always, discuss `open-vcdiff` in the official [`open-vcdiff` discussion group
 
 If you want to get your hands dirty with the code inside `open-vcdiff`, this is the section for you.
 
-### Checking Out the Source from Subversion
+### Checking Out the Source from Git
 
 Checking out the `open-vcdiff` source is most useful if you plan to tweak it yourself. You check out the source for `open-vcdiff` using a Git client as you would for any other project hosted on Github.
 
@@ -63,17 +63,17 @@ Follow either of the two links above to access the appropriate CLA and instructi
 
 To keep the source consistent, readable, diffable and easy to merge, we use a fairly rigid coding style, as defined by the [google-styleguide](http://code.google.com/p/google-styleguide/) project. All patches will be expected to conform to the style outlined [here](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml).
 
-### Submitting Patches
+### Submitting Pull Requests
 
 Please do submit code. Here's what you need to do:
 
-1. Decide which code you want to submit. A submission should be a set of changes that addresses one issue in the `open-vcdiff` issue tracker. Please don't mix more than one logical change per submittal, because it makes the history hard to follow. If you want to make a change that doesn't have a corresponding issue in the issue tracker, please create one.
+1. Decide which code you want to submit. A submission should be a set of changes that addresses one issue in the `open-vcdiff` issue tracker. Please don't mix more than one logical change per pull request, because it makes the history hard to follow. If you want to make a change that doesn't have a corresponding issue in the issue tracker, please create one.
 2. Also, coordinate with team members that are listed on the issue in question. This ensures that work isn't being duplicated and communicating your plan early also generally leads to better patches.
 3. Ensure that your code adheres to [Google C++ style guidelines](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml).
 4. Ensure that there are unit tests for your code. (See Testing, above.)
 5. Sign a Contributor License Agreement.
 6. Make sure there is an issue in the issue tracker that your change addresses. If necessary, create a new issue.
-7. Create a patch file using `git diff`.
+7. Create a Pull Request on GitHub.
 
 ### `open-vcdiff` Committers
 
